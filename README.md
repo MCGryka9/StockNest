@@ -1,0 +1,2 @@
+# StockNest
+Pierwsza aplikacja
